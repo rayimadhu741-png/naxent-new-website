@@ -154,12 +154,21 @@
     font-weight: 800;
 }
 
-/* VISUAL */
+/* VISUAL - IMAGE ONLY - CHANGED HERE ONLY */
 .hero-visual {
     position: relative;
-    height: 460px;
+    height: auto;
     display: grid;
     place-items: center;
+}
+
+.hero-image {
+    width: 50%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 24px 48px rgba(11, 37, 84, 0.16);
 }
 
 .visual-circle {
@@ -542,7 +551,11 @@
     }
 
     .hero-visual {
-        height: 400px;
+        height: auto;
+    }
+
+    .hero-image {
+        max-width: 420px;
     }
 
     .services-header {
@@ -614,8 +627,12 @@
     }
 
     .hero-visual {
-        height: 340px !important;
+        height: auto !important;
         margin-top: 10px;
+    }
+
+    .hero-image {
+        max-width: 340px;
     }
 
     .visual-circle {
@@ -671,7 +688,11 @@
     }
 
     .hero-visual {
-        height: 300px !important;
+        height: auto !important;
+    }
+
+    .hero-image {
+        max-width: 300px;
     }
 
     .dashboard-card {
@@ -706,7 +727,11 @@
     }
 
     .hero-visual {
-        height: 270px !important;
+        height: auto !important;
+    }
+
+    .hero-image {
+        max-width: 260px;
     }
 
     .dashboard-card {

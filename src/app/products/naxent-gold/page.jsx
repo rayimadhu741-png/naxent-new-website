@@ -99,7 +99,7 @@ export default function NaxentGoldPage() {
                         <div className="gold-image-card">
 
                             <img
-                                src="/images/naxent-gold.png"
+                                src="/naxent-gold.png"
                                 alt="Naxent Gold"
                             />
 

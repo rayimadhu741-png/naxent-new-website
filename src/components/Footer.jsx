@@ -86,7 +86,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                {/* RIGHT CARD - IMAGE LA */}
+                {/* RIGHT CARD */}
                 <div className="footer-contact-card">
                     <div className="contact-top">
                         <span className="c-icon big">
@@ -105,7 +105,7 @@ export default function Footer() {
                     </div>
                     <div className="contact-item">
                         <span className="c-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" /></svg></span>
-                        <div><a href="mailto:hello@naxent.in">hello@naxent.in</a><p>Email us</p></div>
+                        <div><a href="mailto:hello@naxent.in">contact@naxent.in</a><p>Email us</p></div>
                     </div>
                     <div className="contact-item">
                         <span className="c-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" /></svg></span>
@@ -116,7 +116,12 @@ export default function Footer() {
 
             <div className="footer-bottom">
                 <p>© 2025 Naxent Financial Technologies Pvt. Ltd. All rights reserved.</p>
-                <div className="bottom-links"><a href="#">Privacy Policy</a><span>|</span><a href="#">Terms of Use</a><span>|</span><a href="#">Grievance</a></div>
+                <div className="bottom-links">
+                    <a href="/sitemap">Sitemap</a><span>|</span>
+                    <a href="#">Privacy Policy</a><span>|</span>
+                    <a href="#">Terms of Use</a><span>|</span>
+                    <a href="#">Grievance</a>
+                </div>
             </div>
         </footer>
     );

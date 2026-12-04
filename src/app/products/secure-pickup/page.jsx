@@ -79,7 +79,7 @@ export default function SecurePickupPage() {
                         <div className="secure-image-card">
 
                             <img
-                                src="/images/secure-pickup.png"
+                                src="/secure-pickup.png"
                                 alt="Secure Pickup"
                             />
 

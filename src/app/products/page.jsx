@@ -148,7 +148,7 @@ export default function ProductPage() {
                         <div className="product-image-wrapper">
 
                             <img
-                                src="/hero.png"
+                                src="/products.png"
                                 alt="Naxent financial technology"
                                 className="product-main-image"
                             />
@@ -158,7 +158,6 @@ export default function ProductPage() {
                     </div>
 
                 </section>
-
 
                 {/* =====================================================
                     FEATURED PRODUCTS SECTION
@@ -192,9 +191,8 @@ export default function ProductPage() {
 
                         </div>
 
-
                         {/* =================================================
-                            PRODUCT GRID
+                            PRODUCT GRID - 4 IN SAME LINE
                         ================================================= */}
                         <div className="products-grid">
 
@@ -214,7 +212,7 @@ export default function ProductPage() {
                                     </span>
 
                                     <img
-                                        src="/images/geocheckin.png"
+                                        src="/geo.png"
                                         alt="GeoCheckIn product"
                                     />
 
@@ -243,7 +241,6 @@ export default function ProductPage() {
 
                             </article>
 
-
                             {/* =================================================
                                 PRODUCT 02 — NAXENT GOLD
                             ================================================= */}
@@ -260,7 +257,7 @@ export default function ProductPage() {
                                     </span>
 
                                     <img
-                                        src="/images/naxent-gold.png"
+                                        src="/naxent-gold.png"
                                         alt="Naxent Gold product"
                                     />
 
@@ -292,7 +289,6 @@ export default function ProductPage() {
 
                             </article>
 
-
                             {/* =================================================
                                 PRODUCT 03 — SECURE PICKUP
                             ================================================= */}
@@ -309,7 +305,7 @@ export default function ProductPage() {
                                     </span>
 
                                     <img
-                                        src="/images/secure-pickup.png"
+                                        src="/secure-pickup.png"
                                         alt="Secure Pickup product"
                                     />
 
@@ -339,8 +335,53 @@ export default function ProductPage() {
 
                             </article>
 
-                        </div>
+                            {/* =================================================
+                                PRODUCT 04 — NAXENT AI LABS - NEW
+                            ================================================= */}
+                            <article className="product-card product-card-purple">
 
+                                <div className="product-card-image">
+
+                                    <span className="product-card-number">
+                                        04
+                                    </span>
+
+                                    <span className="product-card-label">
+                                        AI LEARNING
+                                    </span>
+
+                                    <img
+                                        src="/images/naxent-ai-labs.png"
+                                        alt="Naxent AI Labs product"
+                                    />
+
+                                </div>
+
+                                <div className="product-card-content">
+
+                                    <h3>
+                                        Naxent AI Labs
+                                    </h3>
+
+                                    <p>
+                                        AI-powered learning labs with hands-on
+                                        courses, smart assessments and real-world
+                                        projects. Learn AI skills the practical way.
+                                    </p>
+
+                                    <Link
+                                        href="/products/naxent-ai-labs"
+                                        aria-label="Learn more about Naxent AI Labs"
+                                    >
+                                        Learn More
+                                        <span>→</span>
+                                    </Link>
+
+                                </div>
+
+                            </article>
+
+                        </div>
 
                         {/* =================================================
                             BOTTOM CTA
@@ -363,7 +404,6 @@ export default function ProductPage() {
 
                 </section>
 
-
                 {/* =====================================================
                     COMING SOON SECTION
                 ===================================================== */}
@@ -384,7 +424,6 @@ export default function ProductPage() {
                         className="coming-decoration coming-decoration-right"
                         aria-hidden="true"
                     ></div>
-
 
                     <div className="coming-soon-inner">
 
@@ -423,7 +462,6 @@ export default function ProductPage() {
 
                         </div>
 
-
                         {/* =================================================
                             COMING SOON GRID
                         ================================================= */}
@@ -457,7 +495,6 @@ export default function ProductPage() {
 
                                 </div>
 
-
                                 <div className="coming-card-content">
 
                                     <h3>
@@ -480,7 +517,6 @@ export default function ProductPage() {
                                 </div>
 
                             </article>
-
 
                             {/* =================================================
                                 NAXENT UPI
@@ -510,7 +546,6 @@ export default function ProductPage() {
 
                                 </div>
 
-
                                 <div className="coming-card-content">
 
                                     <h3>
@@ -539,7 +574,6 @@ export default function ProductPage() {
                     </div>
 
                 </section>
-
 
                 {/* =====================================================
                     SIMPLE BY DESIGN / HOW IT WORKS
@@ -573,7 +607,6 @@ export default function ProductPage() {
 
                             </div>
 
-
                             {/* =================================================
                                 CENTER HEADING
                             ================================================= */}
@@ -591,7 +624,6 @@ export default function ProductPage() {
 
                             </div>
 
-
                             {/* =================================================
                                 RIGHT IMAGE
                             ================================================= */}
@@ -605,7 +637,6 @@ export default function ProductPage() {
                             </div>
 
                         </div>
-
 
                         {/* =================================================
                             SIMPLE DESIGN STEPS
@@ -634,7 +665,6 @@ export default function ProductPage() {
 
                             </article>
 
-
                             {/* STEP 02 */}
                             <article className="simple-design-card">
 
@@ -658,7 +688,6 @@ export default function ProductPage() {
 
                             </article>
 
-
                             {/* STEP 03 */}
                             <article className="simple-design-card">
 
@@ -681,7 +710,6 @@ export default function ProductPage() {
                                 </p>
 
                             </article>
-
 
                             {/* STEP 04 */}
                             <article className="simple-design-card">
@@ -713,7 +741,6 @@ export default function ProductPage() {
                 </section>
 
             </main>
-
 
             {/* =====================================================
                 FOOTER

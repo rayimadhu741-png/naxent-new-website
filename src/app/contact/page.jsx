@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 import "./page.css";
+
 import {
     FiMapPin, FiGrid, FiMail, FiPhone, FiUser,
     FiBriefcase, FiMessageSquare, FiArrowRight,
@@ -11,7 +12,6 @@ import {
 export default function ContactPage() {
 
     useEffect(() => {
-        // Auto scroll animation ni kill chestundi
         document.documentElement.style.scrollBehavior = "auto";
         window.history.scrollRestoration = "manual";
         window.scrollTo(0, 0);
@@ -68,6 +68,34 @@ export default function ContactPage() {
                         </form>
                     </div>
                 </section>
+
+                {/* SIMPLE & PROFESSIONAL COMPANY LOCATION - ONLY LEFT SIDE IMAGE TYPE */}
+                <div className="naxent-location-full-bg">
+                    <section className="naxent-map-professional">
+                        <div className="naxent-map-left" style={{ padding: 0, background: '#2C426E', overflow: 'hidden' }}>
+                            {/* LEFT SIDE THAT IMAGE TYPE - IMAGE ONLY */}
+                            <img
+                                src="/map.png"
+                                alt="NAXENT LOCATION - Find Explore Connect"
+                                style={{ width: '100%', height: '45%', objectFit: 'cover', display: 'block' }}
+                            />
+                        </div>
+
+                        <div className="naxent-map-right">
+                            {/* LIVE GOOGLE MAP - Nee screenshot laaga exact */}
+                            <iframe
+                                src="https://www.google.com/maps?q=Naxent%20Technologies%20Private%20Limited%2C%203RD%20FLOOR%2C%2079%20VV%20Koil%20St%2C%20Thillaiyadi%20Valliammai%20Nagar%2C%20Anna%20Nagar%20West%20Extension%2C%20Chennai%20600040&z=17&hl=en&output=embed"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                                title="Naxent Technologies Private Limited - Live Location"
+                            ></iframe>
+                        </div>
+                    </section>
+                </div>
             </main>
             <Footer />
         </>

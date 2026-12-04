@@ -135,7 +135,7 @@ export default function GeoCheckInPage() {
 
                             <div className="geo-product-image">
                                 <img
-                                    src="/images/geocheckin.png"
+                                    src="/geo.png"
                                     alt="GeoCheckIn application"
                                 />
                             </div>

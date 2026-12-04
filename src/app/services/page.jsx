@@ -124,65 +124,16 @@ export default function ServicesPage() {
                             </div>
                         </div>
 
-                        {/* RIGHT VISUAL */}
+                        {/* RIGHT VISUAL - IMAGE ONLY - CHANGED HERE ONLY */}
                         <div className="hero-visual">
-
-                            <div className="visual-circle"></div>
-
-                            <div className="floating-icon icon-code">
-                                &lt;/&gt;
-                            </div>
-
-                            <div className="floating-icon icon-arrow">
-                                ↗
-                            </div>
-
-                            <div className="floating-icon icon-settings">
-                                ⚙
-                            </div>
-
-                            <div className="floating-icon icon-cloud">
-                                ☁
-                            </div>
-
-                            <div className="dashboard-card">
-
-                                <div className="dashboard-top">
-                                    <div className="dashboard-dots">
-                                        <span></span>
-                                        <span></span>
-                                        <span></span>
-                                    </div>
-                                </div>
-
-                                <div className="dashboard-title">
-                                    Build
-                                    <br />
-                                    Grow
-                                    <br />
-                                    Succeed
-                                </div>
-
-                                <div className="chart">
-
-                                    <div className="bar bar-1"></div>
-                                    <div className="bar bar-2"></div>
-                                    <div className="bar bar-3"></div>
-                                    <div className="bar bar-4"></div>
-                                    <div className="bar bar-5"></div>
-
-                                    <div className="chart-line"></div>
-
-                                </div>
-
-                            </div>
-
-                            <div className="dashboard-base"></div>
-
+                            <img
+                                src="/services.png"
+                                alt="Our Services"
+                                className="hero-image"
+                            />
                         </div>
                     </div>
                 </section>
-
 
                 {/* ================= SERVICES SECTION ================= */}
                 <section className="services-list-section">
@@ -212,7 +163,6 @@ export default function ServicesPage() {
                             </button>
 
                         </div>
-
 
                         {/* SERVICE CARDS */}
                         <div className="services-grid">
